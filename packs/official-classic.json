@@ -1,0 +1,629 @@
+{
+  "v": 1,
+  "id": "official-classic",
+  "name": "飞书官方全量行内表情",
+  "description": "飞书 / Lark 桌面端官方标准行内小表情全集，支持关键词搜索、快速收藏与从左到右连续插入。",
+  "kind": "inline",
+  "scope": "public",
+  "reactionCdnBase": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/",
+  "groups": [
+    {
+      "id": "gestures",
+      "name": "高频互动 / 手势",
+      "items": [
+        {
+          "key": "APPLAUSE",
+          "label": "掌声",
+          "imageKey": "emoji_applaud_v2.png"
+        },
+        {
+          "key": "CLAP",
+          "label": "鼓掌",
+          "imageKey": "emoji_clap.png"
+        },
+        {
+          "key": "FINGERHEART",
+          "label": "Fingerheart",
+          "imageKey": "emoji_fingerheart_v2.png"
+        },
+        {
+          "key": "FISTBUMP",
+          "label": "碰拳",
+          "imageKey": "emoji_fistbump_v2.png"
+        },
+        {
+          "key": "HIGHFIVE",
+          "label": "击掌",
+          "imageKey": "emoji_highfive_v2.png"
+        },
+        {
+          "key": "HUG",
+          "label": "拥抱",
+          "imageKey": "emoji_hug.png"
+        },
+        {
+          "key": "OK",
+          "label": "OK",
+          "imageKey": "emoji_ok_v2.png"
+        },
+        {
+          "key": "PRAISE",
+          "label": "点赞",
+          "imageKey": "emoji_praise.png"
+        },
+        {
+          "key": "SALUTE",
+          "label": "致敬",
+          "imageKey": "emoji_salute_v2.png"
+        },
+        {
+          "key": "SHAKE",
+          "label": "Shake",
+          "imageKey": "emoji_shake_v2.png"
+        },
+        {
+          "key": "THANKS",
+          "label": "感谢",
+          "imageKey": "emoji_thanks_v2.png"
+        },
+        {
+          "key": "THUMBSUP",
+          "label": "赞",
+          "imageKey": "emoji_thumbsup_v2.png"
+        },
+        {
+          "key": "WAVE",
+          "label": "挥手",
+          "imageKey": "emoji_wave.png"
+        },
+        {
+          "key": "YEAH",
+          "label": "耶",
+          "imageKey": "emoji_yeah.png"
+        },
+        {
+          "key": "DONE",
+          "label": "完成",
+          "imageKey": "emoji_done.png"
+        },
+        {
+          "key": "MUSCLE",
+          "label": "加油",
+          "imageKey": "emoji_fighton_v2.png"
+        }
+      ]
+    },
+    {
+      "id": "faces",
+      "name": "表情情绪",
+      "items": [
+        {
+          "key": "ANGRY",
+          "label": "生气",
+          "imageKey": "emoji_angry.png"
+        },
+        {
+          "key": "BEAR",
+          "label": "熊",
+          "imageKey": "emoji_bear.png"
+        },
+        {
+          "key": "BLUBBER",
+          "label": "泪奔",
+          "imageKey": "emoji_blubber.png"
+        },
+        {
+          "key": "XBLUSH",
+          "label": "脸红",
+          "imageKey": "emoji_blush.png"
+        },
+        {
+          "key": "CHUCKLE",
+          "label": "偷笑",
+          "imageKey": "emoji_chuckle.png"
+        },
+        {
+          "key": "SHOWOFF",
+          "label": "炫耀",
+          "imageKey": "emoji_showoff.png"
+        },
+        {
+          "key": "CRAZY",
+          "label": "抓狂",
+          "imageKey": "emoji_crazy.png"
+        },
+        {
+          "key": "CRY",
+          "label": "流泪",
+          "imageKey": "emoji_cry.png"
+        },
+        {
+          "key": "CUCUMBER",
+          "label": "Cucumber",
+          "imageKey": "emoji_cucumber_v3.png"
+        },
+        {
+          "key": "DIZZY",
+          "label": "晕",
+          "imageKey": "emoji_dizzy.png"
+        },
+        {
+          "key": "DROWSY",
+          "label": "Drowsy",
+          "imageKey": "emoji_drowsy.png"
+        },
+        {
+          "key": "DULL",
+          "label": "发呆",
+          "imageKey": "emoji_dull.png"
+        },
+        {
+          "key": "EMBARRASSED",
+          "label": "Embarrassed",
+          "imageKey": "emoji_embarrassed.png"
+        },
+        {
+          "key": "ERROR",
+          "label": "Error",
+          "imageKey": "emoji_errr.png"
+        },
+        {
+          "key": "EYESCLOSED",
+          "label": "闭眼",
+          "imageKey": "emoji_eyesclosed.png"
+        },
+        {
+          "key": "FACEPALM",
+          "label": "捂脸",
+          "imageKey": "emoji_facepalm.png"
+        },
+        {
+          "key": "GLANCE",
+          "label": "斜眼",
+          "imageKey": "emoji_glance.png"
+        },
+        {
+          "key": "BLUSH",
+          "label": "害羞红脸",
+          "imageKey": "emoji_grin.png"
+        },
+        {
+          "key": "HAMMER",
+          "label": "Hammer",
+          "imageKey": "emoji_hammer_v1.png"
+        },
+        {
+          "key": "HEADSET",
+          "label": "Headset",
+          "imageKey": "emoji_headset_v3.png"
+        },
+        {
+          "key": "HEARTBROKEN",
+          "label": "Heartbroken",
+          "imageKey": "emoji_heartbroken.png"
+        },
+        {
+          "key": "HUSKY",
+          "label": "哈士奇",
+          "imageKey": "emoji_husky.png"
+        },
+        {
+          "key": "INNOCENTSMILE",
+          "label": "乖巧",
+          "imageKey": "emoji_innocentsmile.png"
+        },
+        {
+          "key": "JOYFUL",
+          "label": "愉快",
+          "imageKey": "emoji_joyful.png"
+        },
+        {
+          "key": "KISS",
+          "label": "Kiss",
+          "imageKey": "emoji_kiss.png"
+        },
+        {
+          "key": "LAUGH",
+          "label": "大笑",
+          "imageKey": "emoji_laugh.png"
+        },
+        {
+          "key": "LOL",
+          "label": "笑哭",
+          "imageKey": "emoji_lol.png"
+        },
+        {
+          "key": "LOOKDOWN",
+          "label": "Lookdown",
+          "imageKey": "emoji_lookdown.png"
+        },
+        {
+          "key": "LOVE",
+          "label": "Love",
+          "imageKey": "emoji_love.png"
+        },
+        {
+          "key": "BLACKFACE",
+          "label": "Blackface",
+          "imageKey": "emoji_blackface.png"
+        },
+        {
+          "key": "NOSEPICK",
+          "label": "抠鼻",
+          "imageKey": "emoji_nosepick.png"
+        },
+        {
+          "key": "PETRIFIED",
+          "label": "Petrified",
+          "imageKey": "emoji_petrified.png"
+        },
+        {
+          "key": "PROUD",
+          "label": "得意",
+          "imageKey": "emoji_proud.png"
+        },
+        {
+          "key": "PUKE",
+          "label": "Puke",
+          "imageKey": "emoji_puke.png"
+        },
+        {
+          "key": "SCOWL",
+          "label": "发怒",
+          "imageKey": "emoji_scowl.png"
+        },
+        {
+          "key": "SHHH",
+          "label": "Shhh",
+          "imageKey": "emoji_shhh.png"
+        },
+        {
+          "key": "SHOCKED",
+          "label": "Shocked",
+          "imageKey": "emoji_shocked.png"
+        },
+        {
+          "key": "SHY",
+          "label": "害羞",
+          "imageKey": "emoji_shy.png"
+        },
+        {
+          "key": "SICK",
+          "label": "Sick",
+          "imageKey": "emoji_sick.png"
+        },
+        {
+          "key": "SILENT",
+          "label": "闭嘴",
+          "imageKey": "emoji_silent.png"
+        },
+        {
+          "key": "SLAP",
+          "label": "打脸",
+          "imageKey": "emoji_slap.png"
+        },
+        {
+          "key": "SLEEP",
+          "label": "睡",
+          "imageKey": "emoji_sleep.png"
+        },
+        {
+          "key": "SLIGHT",
+          "label": "Slight",
+          "imageKey": "emoji_slight.png"
+        },
+        {
+          "key": "SMART",
+          "label": "机智",
+          "imageKey": "emoji_smart.png"
+        },
+        {
+          "key": "SMILE",
+          "label": "微笑",
+          "imageKey": "emoji_smile.png"
+        },
+        {
+          "key": "SMIRK",
+          "label": "奸笑",
+          "imageKey": "emoji_smirk.png"
+        },
+        {
+          "key": "SMOOCH",
+          "label": "亲亲",
+          "imageKey": "emoji_smooch.png"
+        },
+        {
+          "key": "SMUG",
+          "label": "Smug",
+          "imageKey": "emoji_smug.png"
+        },
+        {
+          "key": "SOB",
+          "label": "大哭",
+          "imageKey": "emoji_sob.png"
+        },
+        {
+          "key": "SPEECHLESS",
+          "label": "Speechless",
+          "imageKey": "emoji_speechless.png"
+        },
+        {
+          "key": "SPITBLOOD",
+          "label": "吐血",
+          "imageKey": "emoji_spitblood.png"
+        },
+        {
+          "key": "STRIVE",
+          "label": "Strive",
+          "imageKey": "emoji_strive.png"
+        },
+        {
+          "key": "SWEAT",
+          "label": "流汗",
+          "imageKey": "emoji_sweat.png"
+        },
+        {
+          "key": "TEARS",
+          "label": "Tears",
+          "imageKey": "emoji_tears.png"
+        },
+        {
+          "key": "TEASE",
+          "label": "Tease",
+          "imageKey": "emoji_tease.png"
+        },
+        {
+          "key": "TERROR",
+          "label": "Terror",
+          "imageKey": "emoji_terror.png"
+        },
+        {
+          "key": "THINKING",
+          "label": "思考",
+          "imageKey": "emoji_thinking.png"
+        },
+        {
+          "key": "TOASTED",
+          "label": "干杯",
+          "imageKey": "emoji_toasted.png"
+        },
+        {
+          "key": "TONGUE",
+          "label": "吐舌",
+          "imageKey": "emoji_tongue.png"
+        },
+        {
+          "key": "WAIL",
+          "label": "Wail",
+          "imageKey": "emoji_wail.png"
+        },
+        {
+          "key": "WHAT",
+          "label": "What",
+          "imageKey": "emoji_what.png"
+        },
+        {
+          "key": "WHIMPER",
+          "label": "Whimper",
+          "imageKey": "emoji_whimper.png"
+        },
+        {
+          "key": "WINK",
+          "label": "调皮",
+          "imageKey": "emoji_wink.png"
+        },
+        {
+          "key": "WITTY",
+          "label": "Witty",
+          "imageKey": "emoji_witty.png"
+        },
+        {
+          "key": "WOW",
+          "label": "哇",
+          "imageKey": "emoji_wow.png"
+        },
+        {
+          "key": "WRONGED",
+          "label": "Wronged",
+          "imageKey": "emoji_wronged.png"
+        },
+        {
+          "key": "YAWN",
+          "label": "打哈欠",
+          "imageKey": "emoji_yawn.png"
+        },
+        {
+          "key": "LUCK",
+          "label": "Luck",
+          "imageKey": "emoji_luck.png"
+        },
+        {
+          "key": "REDPACKET",
+          "label": "Redpacket",
+          "imageKey": "emoji_redpacket.png"
+        },
+        {
+          "key": "FIRECRACKER",
+          "label": "Firecracker",
+          "imageKey": "emoji_firecracker_v3.png"
+        },
+        {
+          "key": "CALF",
+          "label": "Calf",
+          "imageKey": "emoji_calf.png"
+        },
+        {
+          "key": "BULL",
+          "label": "Bull",
+          "imageKey": "emoji_bull.png"
+        },
+        {
+          "key": "CANDIEDHAWS",
+          "label": "Candiedhaws",
+          "imageKey": "emoji_candiedhaws.png"
+        },
+        {
+          "key": "ENOUGH",
+          "label": "Enough",
+          "imageKey": "emoji_enough.png"
+        },
+        {
+          "key": "COMFORT",
+          "label": "Comfort",
+          "imageKey": "emoji_comfort.png"
+        },
+        {
+          "key": "DROOL",
+          "label": "流口水",
+          "imageKey": "emoji_drool.png"
+        },
+        {
+          "key": "TRICK",
+          "label": "Trick",
+          "imageKey": "emoji_trick.png"
+        },
+        {
+          "key": "HAUGHTY",
+          "label": "Haughty",
+          "imageKey": "emoji_irritated_v2.png"
+        },
+        {
+          "key": "FROWN",
+          "label": "皱眉",
+          "imageKey": "emoji_frown.png"
+        },
+        {
+          "key": "JIAYI",
+          "label": "Jiayi",
+          "imageKey": "emoji_plusone.png"
+        },
+        {
+          "key": "ATTENTION",
+          "label": "Attention",
+          "imageKey": "emoji_attention.png"
+        },
+        {
+          "key": "WELLDONE",
+          "label": "Welldone",
+          "imageKey": "emoji_welldone.png"
+        },
+        {
+          "key": "FOLLOWME",
+          "label": "Followme",
+          "imageKey": "emoji_followme.png"
+        },
+        {
+          "key": "DETERGENT",
+          "label": "Detergent",
+          "imageKey": "emoji_detergent.png"
+        },
+        {
+          "key": "AWESOME",
+          "label": "Awesome",
+          "imageKey": "emoji_awesome.png"
+        },
+        {
+          "key": "GOODJOB",
+          "label": "Goodjob",
+          "imageKey": "emoji_goodjob.png"
+        },
+        {
+          "key": "LGTM",
+          "label": "Lgtm",
+          "imageKey": "emoji_lgtm_v3.png"
+        },
+        {
+          "key": "OKR",
+          "label": "Okr",
+          "imageKey": "emoji_okr.png"
+        },
+        {
+          "key": "TV",
+          "label": "Tv",
+          "imageKey": "emoji_tv_v1.png"
+        },
+        {
+          "key": "MONEY",
+          "label": "Money",
+          "imageKey": "emoji_money.png"
+        },
+        {
+          "key": "AWESOMEN",
+          "label": "Awesomen",
+          "imageKey": "emoji_awesomen_v2.png"
+        },
+        {
+          "key": "FORTUNE",
+          "label": "Fortune",
+          "imageKey": "emoji_fortune.png"
+        }
+      ]
+    },
+    {
+      "id": "objects",
+      "name": "氛围 / 物品",
+      "items": [
+        {
+          "key": "BEER",
+          "label": "啤酒",
+          "imageKey": "emoji_beer.png"
+        },
+        {
+          "key": "BOMB",
+          "label": "炸弹",
+          "imageKey": "emoji_bomb.png"
+        },
+        {
+          "key": "CAKE",
+          "label": "蛋糕",
+          "imageKey": "emoji_cake_v2.png"
+        },
+        {
+          "key": "CLEAVER",
+          "label": "菜刀",
+          "imageKey": "emoji_cleaver_v3.png"
+        },
+        {
+          "key": "GIFT",
+          "label": "礼物",
+          "imageKey": "emoji_gift_v2.png"
+        },
+        {
+          "key": "HEART",
+          "label": "爱心",
+          "imageKey": "emoji_heart.png"
+        },
+        {
+          "key": "LIPS",
+          "label": "Lips",
+          "imageKey": "emoji_lips_v1.png"
+        },
+        {
+          "key": "PARTY",
+          "label": "撒花",
+          "imageKey": "emoji_party.png"
+        },
+        {
+          "key": "POOP",
+          "label": "便便",
+          "imageKey": "emoji_poop.png"
+        },
+        {
+          "key": "ROSE",
+          "label": "玫瑰",
+          "imageKey": "emoji_rose.png"
+        },
+        {
+          "key": "SKULL",
+          "label": "骷髅",
+          "imageKey": "emoji_skull.png"
+        },
+        {
+          "key": "FIREWORKS",
+          "label": "Fireworks",
+          "imageKey": "emoji_fireworks_v2.png"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "v": 1,
+  "id": "lark-inline-emoji-public-market",
+  "name": "Lark Inline Emoji 公开表情市场",
+  "description": "官方通用行内小表情静态市场（纯 JSON 数据协议，通过 jsDelivr / GitHub Raw 全球分发，欢迎 PR 投稿公开合规表情包）。",
+  "updatedAt": "2026-12-23T08:17:23Z",
+  "packs": [
+    {
+      "id": "official-hidden",
+      "name": "官方隐藏 / 限量行内表情",
+      "description": "飞书官方限量、特色与年份纪念行内小表情（凝视、吃瓜群众、紫薇别走、彩虹、2021–2026 等），全租户可用，点击即可连点混排插入。",
+      "kind": "inline",
+      "scope": "public",
+      "count": 16,
+      "tags": [
+        "官方",
+        "隐藏",
+        "限量",
+        "行内"
+      ],
+      "coverUrl": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/emoji_dullstare.png",
+      "version": "2026.12.23",
+      "packUrl": "packs/official-hidden.json"
+    },
+    {
+      "id": "official-classic",
+      "name": "飞书官方全量行内表情",
+      "description": "飞书 / Lark 桌面端官方标准行内小表情全集，支持关键词搜索、快速收藏与从左到右连续插入。",
+      "kind": "inline",
+      "scope": "public",
+      "count": 120,
+      "tags": [
+        "官方",
+        "全量",
+        "行内"
+      ],
+      "coverUrl": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/emoji_applaud_v2.png",
+      "version": "2026.12.23",
+      "packUrl": "packs/official-classic.json"
+    }
+  ]
+}

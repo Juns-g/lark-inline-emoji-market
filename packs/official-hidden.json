@@ -1,0 +1,109 @@
+{
+  "v": 1,
+  "id": "official-hidden",
+  "name": "官方隐藏 / 限量行内表情",
+  "description": "飞书官方限量、特色与年份纪念行内小表情（凝视、吃瓜群众、紫薇别走、彩虹、2021–2026 等），全租户可用，点击即可连点混排插入。",
+  "kind": "inline",
+  "scope": "public",
+  "reactionCdnBase": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/",
+  "groups": [
+    {
+      "id": "limited",
+      "name": "官方限量 / 隐藏",
+      "items": [
+        {
+          "key": "DULLSTARE",
+          "label": "凝视",
+          "imageKey": "emoji_dullstare.png"
+        },
+        {
+          "key": "BETRAYED",
+          "label": "背叛",
+          "imageKey": "emoji_betrayed.png"
+        },
+        {
+          "key": "EATING",
+          "label": "吃瓜群众",
+          "imageKey": "emoji_eating.png"
+        },
+        {
+          "key": "BIGKISS",
+          "label": "如花",
+          "imageKey": "emoji_bigkiss.png"
+        },
+        {
+          "key": "DONNOTGO",
+          "label": "紫薇别走",
+          "imageKey": "emoji_donnotgo.png"
+        },
+        {
+          "key": "GeneralVacation",
+          "label": "休假",
+          "imageKey": "emoji_onleavestatus.png"
+        },
+        {
+          "key": "Alarm",
+          "label": "闹钟",
+          "imageKey": "emoji_alarm.png"
+        }
+      ]
+    },
+    {
+      "id": "special",
+      "name": "特色互动",
+      "items": [
+        {
+          "key": "UPPERLEFT",
+          "label": "点击",
+          "imageKey": "emoji_click_v2.png"
+        },
+        {
+          "key": "OBSESSED",
+          "label": "心心脸",
+          "imageKey": "emoji_hearts_v2.png"
+        },
+        {
+          "key": "RAINBOWPUKE",
+          "label": "彩虹",
+          "imageKey": "emoji_rainbowpuke_v2.png"
+        }
+      ]
+    },
+    {
+      "id": "years",
+      "name": "年份纪念",
+      "items": [
+        {
+          "key": "2026",
+          "label": "2026",
+          "imageKey": "emoji_2026_v1.png"
+        },
+        {
+          "key": "2025",
+          "label": "2025",
+          "imageKey": "emoji_2025_v1.png"
+        },
+        {
+          "key": "2024",
+          "label": "2024",
+          "imageKey": "emoji_2024_v1.png"
+        },
+        {
+          "key": "2023",
+          "label": "2023",
+          "imageKey": "emoji_2023_v4.png"
+        },
+        {
+          "key": "2022",
+          "label": "2022",
+          "imageKey": "emoji_twentytwentytwo.png"
+        },
+        {
+          "key": "2021",
+          "label": "2021",
+          "imageKey": "emoji_twentytwentyone_v2.png"
+        }
+      ]
+    }
+  ]
+}
