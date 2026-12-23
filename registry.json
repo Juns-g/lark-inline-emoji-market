@@ -3,7 +3,7 @@
   "id": "lark-inline-emoji-public-market",
   "name": "Lark Inline Emoji 公开表情市场",
   "description": "Public official Feishu inline emojis + permission-gated tenant packs (auto-unlocked only when the current Feishu account has permission)",
-  "updatedAt": "2026-12-23T09:24:07Z",
+  "updatedAt": "2026-12-23T09:26:29Z",
   "packs": [
     {
       "id": "official-hidden",
@@ -19,8 +19,10 @@
         "行内"
       ],
       "coverUrl": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/emoji_dullstare.png",
-      "version": "2026.12.23",
-      "packUrl": "packs/official-hidden.json"
+      "version": "b1fc7db0b6b85c04",
+      "packUrl": "packs/official-hidden.json",
+      "bytes": 2656,
+      "sha256": "b1fc7db0b6b85c04d2893b65a9f314e277162d6e50d3dd652de0989a65c8af0d"
     },
     {
       "id": "community-naiwa-dounai",
@@ -35,9 +37,19 @@
       "count": 50,
       "description": "含豆奶、Naiwa 与 Claude / DeepSeek / 猫猫热梗等行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_0018d_3bd19d4b-1e5c-41df-8922-5e6669b9c3ix",
-      "url": "packs/community-naiwa-dounai.json",
       "bytes": 4661,
-      "sha256": "af355443c28bbc166ce81f168a5edd4b4b2e4e3584c2522ed669899befcdd36d"
+      "sha256": "af355443c28bbc166ce81f168a5edd4b4b2e4e3584c2522ed669899befcdd36d",
+      "packUrl": "packs/community-naiwa-dounai.json",
+      "version": "af355443c28bbc16",
+      "tags": [
+        "Naiwa",
+        "豆奶",
+        "Claude",
+        "DeepSeek",
+        "AI",
+        "热梗",
+        "行内"
+      ]
     },
     {
       "id": "community-cats",
@@ -53,9 +65,17 @@
       "count": 193,
       "description": "含小鼻嘎可乐、猫咪日常、猫咪互动与其他猫共 4 组行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00ju_964f5abb-086d-4996-8a17-198db634335g",
-      "url": "packs/community-cats.json",
       "bytes": 16716,
-      "sha256": "bcfdffdc6c4649074dc89e04d363e55cc0e6c25e89299d2ec05973c57ca93b71"
+      "sha256": "bcfdffdc6c4649074dc89e04d363e55cc0e6c25e89299d2ec05973c57ca93b71",
+      "packUrl": "packs/community-cats.json",
+      "version": "bcfdffdc6c464907",
+      "tags": [
+        "猫咪",
+        "小鼻嘎可乐",
+        "猫",
+        "日常",
+        "行内"
+      ]
     },
     {
       "id": "community-pigs",
@@ -68,9 +88,16 @@
       "count": 48,
       "description": "含小猪日常互动与反馈行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_99b7b057-3485-451a-b550-671fb302104g",
-      "url": "packs/community-pigs.json",
       "bytes": 4133,
-      "sha256": "9a9bbd35f2764bd0b71571e4a9ce0116f239079578fd62ae23207fa4b587c530"
+      "sha256": "9a9bbd35f2764bd0b71571e4a9ce0116f239079578fd62ae23207fa4b587c530",
+      "packUrl": "packs/community-pigs.json",
+      "version": "9a9bbd35f2764bd0",
+      "tags": [
+        "猪",
+        "小猪",
+        "日常",
+        "行内"
+      ]
     },
     {
       "id": "community-birds",
@@ -83,9 +110,16 @@
       "count": 72,
       "description": "含礼貌的闭眼 / 怀疑人生 / 憋笑等小鸟行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_0e181d8a-31b3-45a7-8f40-aa5b2996097g",
-      "url": "packs/community-birds.json",
       "bytes": 6011,
-      "sha256": "f36a4dadd839435cb448ec27cde2bb402fb7c093fbb9c6087b91c43b9693600b"
+      "sha256": "f36a4dadd839435cb448ec27cde2bb402fb7c093fbb9c6087b91c43b9693600b",
+      "packUrl": "packs/community-birds.json",
+      "version": "f36a4dadd839435c",
+      "tags": [
+        "鸟",
+        "礼貌鸟",
+        "小鸟",
+        "行内"
+      ]
     },
     {
       "id": "community-idioms",
@@ -98,9 +132,17 @@
       "count": 93,
       "description": "含膜拜大佬、红温、闭环、狗头保命等行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00lp_394de0d7-2fef-4a63-beaf-36812821b14g",
-      "url": "packs/community-idioms.json",
       "bytes": 7729,
-      "sha256": "7e17b7d7bc071d54d8773b3236fdbebea1c5fa7b90b3a38d26eee36dbd6b136c"
+      "sha256": "7e17b7d7bc071d54d8773b3236fdbebea1c5fa7b90b3a38d26eee36dbd6b136c",
+      "packUrl": "packs/community-idioms.json",
+      "version": "7e17b7d7bc071d54",
+      "tags": [
+        "成语",
+        "职场",
+        "热词",
+        "红温",
+        "行内"
+      ]
     },
     {
       "id": "official-classic",
@@ -111,12 +153,15 @@
       "count": 120,
       "tags": [
         "官方",
+        "经典",
         "全量",
         "行内"
       ],
       "coverUrl": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/emoji_applaud_v2.png",
-      "version": "2026.12.23",
-      "packUrl": "packs/official-classic.json"
+      "version": "cd5f45f2e5595900",
+      "packUrl": "packs/official-classic.json",
+      "bytes": 14870,
+      "sha256": "cd5f45f2e5595900163cfe898eab7887672419daa5567c4822a59ac2ae67102e"
     }
   ]
 }
