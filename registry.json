@@ -2,8 +2,8 @@
   "v": 1,
   "id": "lark-inline-emoji-public-market",
   "name": "Lark Inline Emoji 公开表情市场",
-  "description": "官方通用行内小表情静态市场（纯 JSON 数据协议，通过 jsDelivr / GitHub Raw 全球分发，欢迎 PR 投稿公开合规表情包）。",
-  "updatedAt": "2026-12-23T08:17:23Z",
+  "description": "Public official Feishu inline emojis + permission-gated tenant packs (auto-unlocked only when the current Feishu account has permission)",
+  "updatedAt": "2026-12-23T09:24:07Z",
   "packs": [
     {
       "id": "official-hidden",
@@ -21,6 +21,86 @@
       "coverUrl": "https://sf3-cn.feishucdn.com/obj/lark-reaction-cn/emoji_dullstare.png",
       "version": "2026.12.23",
       "packUrl": "packs/official-hidden.json"
+    },
+    {
+      "id": "community-naiwa-dounai",
+      "name": "Naiwa、豆奶与 AI 热梗",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7719483873306153521",
+        "7719462411798942256",
+        "7719494818533035561"
+      ],
+      "count": 50,
+      "description": "含豆奶、Naiwa 与 Claude / DeepSeek / 猫猫热梗等行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_0018d_3bd19d4b-1e5c-41df-8922-5e6669b9c3ix",
+      "url": "packs/community-naiwa-dounai.json",
+      "bytes": 4661,
+      "sha256": "af355443c28bbc166ce81f168a5edd4b4b2e4e3584c2522ed669899befcdd36d"
+    },
+    {
+      "id": "community-cats",
+      "name": "猫咪合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7476415857836163073",
+        "7166865151950831617",
+        "7205500725052178434",
+        "7168444657398628353"
+      ],
+      "count": 193,
+      "description": "含小鼻嘎可乐、猫咪日常、猫咪互动与其他猫共 4 组行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00ju_964f5abb-086d-4996-8a17-198db634335g",
+      "url": "packs/community-cats.json",
+      "bytes": 16716,
+      "sha256": "bcfdffdc6c4649074dc89e04d363e55cc0e6c25e89299d2ec05973c57ca93b71"
+    },
+    {
+      "id": "community-pigs",
+      "name": "小猪合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7163556044235505665"
+      ],
+      "count": 48,
+      "description": "含小猪日常互动与反馈行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_99b7b057-3485-451a-b550-671fb302104g",
+      "url": "packs/community-pigs.json",
+      "bytes": 4133,
+      "sha256": "9a9bbd35f2764bd0b71571e4a9ce0116f239079578fd62ae23207fa4b587c530"
+    },
+    {
+      "id": "community-birds",
+      "name": "礼貌鸟与小鸟合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7297168719997173761"
+      ],
+      "count": 72,
+      "description": "含礼貌的闭眼 / 怀疑人生 / 憋笑等小鸟行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_0e181d8a-31b3-45a7-8f40-aa5b2996097g",
+      "url": "packs/community-birds.json",
+      "bytes": 6011,
+      "sha256": "f36a4dadd839435cb448ec27cde2bb402fb7c093fbb9c6087b91c43b9693600b"
+    },
+    {
+      "id": "community-idioms",
+      "name": "高频成语与职场热词",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7498327989888253980"
+      ],
+      "count": 93,
+      "description": "含膜拜大佬、红温、闭环、狗头保命等行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00lp_394de0d7-2fef-4a63-beaf-36812821b14g",
+      "url": "packs/community-idioms.json",
+      "bytes": 7729,
+      "sha256": "7e17b7d7bc071d54d8773b3236fdbebea1c5fa7b90b3a38d26eee36dbd6b136c"
     },
     {
       "id": "official-classic",
