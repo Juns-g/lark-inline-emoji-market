@@ -3,7 +3,7 @@
   "id": "lark-inline-emoji-public-market",
   "name": "Lark Inline Emoji 公开表情市场",
   "description": "Public official Feishu inline emojis + permission-gated tenant packs (auto-unlocked only when the current Feishu account has permission)",
-  "updatedAt": "2026-12-23T09:26:29Z",
+  "updatedAt": "2026-12-24T07:21:04Z",
   "packs": [
     {
       "id": "official-hidden",
@@ -34,13 +34,13 @@
         "7719462411798942256",
         "7719494818533035561"
       ],
-      "count": 50,
+      "count": 60,
       "description": "含豆奶、Naiwa 与 Claude / DeepSeek / 猫猫热梗等行内小表情（仅同权限租户自动解锁）",
       "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_0018d_3bd19d4b-1e5c-41df-8922-5e6669b9c3ix",
-      "bytes": 4661,
-      "sha256": "af355443c28bbc166ce81f168a5edd4b4b2e4e3584c2522ed669899befcdd36d",
+      "bytes": 5519,
+      "sha256": "fa4a24b3506a73249ec670b687c74ef3328a11b84de153db2fd627a07cbc8101",
       "packUrl": "packs/community-naiwa-dounai.json",
-      "version": "af355443c28bbc16",
+      "version": "fa4a24b3506a7324",
       "tags": [
         "Naiwa",
         "豆奶",
@@ -141,6 +141,190 @@
         "职场",
         "热词",
         "红温",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-ego",
+      "name": "Ego 与 Ego Meme 合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7719563962555044401",
+        "7719576367935410735",
+        "7719598160271642142",
+        "7719736605646410289",
+        "7719819523796864542",
+        "7719585957715923504"
+      ],
+      "count": 106,
+      "description": "含 Ego 与 Ego Meme 共 2 组行内小表情（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_0018e_a1103a00-fa42-495f-978c-88dadf24b1ix",
+      "bytes": 9830,
+      "sha256": "2b2a8ab0aedcc9ee53ee8798653dad10df3267cba222ab6d19d173788f7bba84",
+      "packUrl": "packs/community-ego.json",
+      "version": "2b2a8ab0aedcc9ee",
+      "tags": [
+        "ego",
+        "ego meme",
+        "Ego",
+        "AI",
+        "热梗",
+        "表情",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-bilibili",
+      "name": "bilibili 表情合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7306163207218069508",
+        "7306166399670534147"
+      ],
+      "count": 67,
+      "description": "含 bilibili 主题行内小表情共 67 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_005j_6f197e4e-3a7f-4636-aab7-1675d4e228ag",
+      "bytes": 5774,
+      "sha256": "95267a7766633925cbed82721dbcd13375d20be9ec673633b0164aa5f69e6da1",
+      "packUrl": "packs/community-bilibili.json",
+      "version": "95267a7766633925",
+      "tags": [
+        "bilibili",
+        "B站",
+        "哔哩哔哩",
+        "bilibili-emoji",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-moonshot",
+      "name": "月之暗面表情合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7321037187925983235",
+        "7512084014027915267",
+        "7632313355994778817",
+        "7720107111971949558"
+      ],
+      "count": 65,
+      "description": "含月之暗面 / Kimi 主题行内小表情共 65 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_006s_ed2110e1-4613-4bcd-ba2b-5f572d0b3b0g",
+      "bytes": 5757,
+      "sha256": "428f134a09a0f3db03e093d32b06230fa0934fe894460b4dda928b204c8dd32b",
+      "packUrl": "packs/community-moonshot.json",
+      "version": "428f134a09a0f3db",
+      "tags": [
+        "月之暗面",
+        "moonshot",
+        "Kimi",
+        "AI",
+        "大模型",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-dagongmiao",
+      "name": "打工喵合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7567260787154239489",
+        "7567286639330852865",
+        "7567298838190424065",
+        "7569850834885591042",
+        "7161620242232311811",
+        "7162003276186140674"
+      ],
+      "count": 134,
+      "description": "含打工喵主题行内小表情完整 134 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00rj_85ed19d9-9bb7-4826-8a59-d7af8875937g",
+      "bytes": 11524,
+      "sha256": "940f1c8359a011de221947b55a6b76577ed9099cb06f2c17c8f2ea720ba82c35",
+      "packUrl": "packs/community-dagongmiao.json",
+      "version": "940f1c8359a011de",
+      "tags": [
+        "打工喵",
+        "dagongmiao",
+        "打工人",
+        "摸鱼",
+        "猫",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-nailong",
+      "name": "奶龙表情合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7704627752418151450",
+        "7704628694890941454"
+      ],
+      "count": 23,
+      "description": "含奶龙主题行内小表情共 23 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v3_00175_7e6173c0-2d44-458f-994f-2a6300e3134g",
+      "bytes": 2327,
+      "sha256": "6c3c41a29f0a384448af2bcb5d413e2aec87c53f2e956e44175f9e8d4f9182e3",
+      "packUrl": "packs/community-nailong.json",
+      "version": "6c3c41a29f0a3844",
+      "tags": [
+        "奶龙",
+        "nailong",
+        "动画",
+        "表情",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-nuan",
+      "name": "暖暖表情合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7283015381848227841",
+        "7311320184827215875",
+        "7463375636385054723",
+        "7580265728700844995"
+      ],
+      "count": 41,
+      "description": "含暖暖主题行内小表情共 41 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_ac46349a-7048-4886-857a-b89cbdb06a6g",
+      "bytes": 3826,
+      "sha256": "103d5582d5961ba17ef8b3f03966bba2ab92616d2f48d99c3364a193fa486805",
+      "packUrl": "packs/community-nuan.json",
+      "version": "103d5582d5961ba1",
+      "tags": [
+        "暖暖",
+        "nuan",
+        "恋与制作人",
+        "游戏",
+        "行内"
+      ]
+    },
+    {
+      "id": "community-limao",
+      "name": "礼貌系列表情合集",
+      "kind": "inline",
+      "scope": "tenant",
+      "probeKeys": [
+        "7224052555088003100",
+        "7297168719997173761"
+      ],
+      "count": 33,
+      "description": "含礼貌系列行内小表情共 33 项（仅同权限租户自动解锁）",
+      "coverUrl": "https://s3-imfile.feishucdn.com/static-resource/v1/v2_ab6a3c14-e4af-4b27-8cca-dcb41a488e0g",
+      "bytes": 3183,
+      "sha256": "799fa03beacd5c2482d8bebad727adeafa73336ea2111784fd0ce0ac607de9ff",
+      "packUrl": "packs/community-limao.json",
+      "version": "799fa03beacd5c24",
+      "tags": [
+        "礼貌",
+        "limao",
+        "礼貌鸟",
+        "问候",
         "行内"
       ]
     },
