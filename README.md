@@ -1,11 +1,11 @@
 # lark-inline-emoji-market
 
-Public static JSON emoji market registry for [Juns-g/lark-inline-emoji](https://github.com/Juns-g/lark-inline-emoji) (Lark / Feishu Desktop macOS plugin).
+Public static JSON emoji market registry for [nwverse/lark-inline-emoji](https://github.com/nwverse/lark-inline-emoji) (Lark / Feishu Desktop macOS plugin).
 
 - **Registry URL (jsDelivr CDN, recommended)**:
-  `https://cdn.jsdelivr.net/gh/Juns-g/lark-inline-emoji-market@main/registry.json`
+  `https://cdn.jsdelivr.net/gh/nwverse/lark-inline-emoji-market@main/registry.json`
 - **Registry URL (GitHub Raw fallback)**:
-  `https://raw.githubusercontent.com/Juns-g/lark-inline-emoji-market/main/registry.json`
+  `https://raw.githubusercontent.com/nwverse/lark-inline-emoji-market/main/registry.json`
 
 ## Included Packs
 
